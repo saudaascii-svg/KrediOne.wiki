@@ -1,0 +1,1 @@
+cara pembatalan pinjaman KrediOne hubungi CS (0853-9319-3291) 
